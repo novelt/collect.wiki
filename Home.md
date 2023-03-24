@@ -1,0 +1,1 @@
+GTS Collect has been forked from ODK Collect on January 2020. The ODK Collect version published at this time was the version [ODK Collect v1.25.1](https://github.com/getodk/collect/releases/tag/v1.25.1), released the 18th of December 2019.
